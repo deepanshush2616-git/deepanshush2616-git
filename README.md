@@ -27,6 +27,6 @@
 
 ## Connect With Me
 
-- LinkedIn: 
+- LinkedIn: www.linkedin.com/in/deepanshu-sharma-a56893432
 - Email: 
 
